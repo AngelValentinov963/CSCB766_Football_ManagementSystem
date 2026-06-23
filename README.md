@@ -4,6 +4,10 @@ A web-based football management simulation built with ASP.NET Core MVC. Users ca
 
 Made for CSCB766 at NBU
 
+
+demo account:
+user:admin
+pass:123
 ---
 
 ## Features
